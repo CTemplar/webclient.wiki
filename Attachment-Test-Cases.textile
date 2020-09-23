@@ -1,3 +1,5 @@
+*Logic Testing*
+
 1. CT -> CT
 > One Attachment
 > 2 Attachments with different name
@@ -18,3 +20,6 @@
 > 2 Attachments with the same name
 > 3 Attachments with 2 same names, 1 different name
 > Forwarding to the other CT user for all above cases
+
+*UI Testing*
+1. Drag Drop
